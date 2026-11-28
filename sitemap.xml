@@ -92,9 +92,19 @@
   </url>
   <url>
     <loc>https://www.pmuroma.it/blog</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.pmuroma.it/blog/prima-consulenza-pmu-cosa-chiedere</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.pmuroma.it/assets/images/studio-pmu-roma-02.png</image:loc>
+      <image:title>Prima consulenza PMU: cosa chiedere e cosa osservare</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.pmuroma.it/blog/trucco-permanente-naturale-cosa-significa</loc>
