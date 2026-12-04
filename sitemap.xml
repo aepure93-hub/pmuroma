@@ -92,9 +92,19 @@
   </url>
   <url>
     <loc>https://www.pmuroma.it/blog</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.pmuroma.it/blog/aftercare-trucco-permanente-errori-da-evitare</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.pmuroma.it/assets/images/portfolio-sopracciglia-pelo-realistico-roma-03.jpeg</image:loc>
+      <image:title>Aftercare trucco permanente: errori da evitare</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.pmuroma.it/blog/prima-consulenza-pmu-cosa-chiedere</loc>
