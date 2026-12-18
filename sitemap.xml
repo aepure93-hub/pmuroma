@@ -92,9 +92,19 @@
   </url>
   <url>
     <loc>https://www.pmuroma.it/blog</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.pmuroma.it/blog/sopracciglia-irregolari-forma-trucco-permanente</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.pmuroma.it/assets/images/portfolio-sopracciglia-pelo-realistico-roma-04.jpeg</image:loc>
+      <image:title>Sopracciglia irregolari: come ragionare sulla forma</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.pmuroma.it/blog/prezzi-trucco-permanente-roma-cosa-valutare</loc>
