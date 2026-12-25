@@ -92,9 +92,19 @@
   </url>
   <url>
     <loc>https://www.pmuroma.it/blog</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.pmuroma.it/blog/colore-labbra-permanente-tonalita-elegante</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.pmuroma.it/assets/images/portfolio-labbra-colore-permanente-roma-04.jpeg</image:loc>
+      <image:title>Colore labbra permanente: come scegliere una tonalità elegante</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.pmuroma.it/blog/sopracciglia-irregolari-forma-trucco-permanente</loc>
